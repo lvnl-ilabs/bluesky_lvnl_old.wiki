@@ -1,4 +1,3 @@
-# iLabs - BlueSky
 This repository contains the iLabs version of [BlueSky](https://github.com/TUDelft-CNS-ATM/bluesky). This wiki contains a guide for adding features/functionalities and the description of the iLabs specific features of BlueSky.
 
 ## Table of Contents
