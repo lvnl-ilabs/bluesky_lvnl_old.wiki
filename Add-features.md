@@ -24,11 +24,19 @@ Follow the following steps to create a new branch:
 
 ![image](https://user-images.githubusercontent.com/93335573/153596540-83f9f3d5-30ca-43d0-b198-fdd6e48b0fa5.png)
 
-4. If it shows the message _Able to merge._, you can click on _Create pull request_. If it shows the message _Can’t automatically merge._, it is wise to first merge the _master_ branch into your own branch. This can be done for example within your IDE (e.g. [PyCharm](https://www.jetbrains.com/help/pycharm/apply-changes-from-one-branch-to-another.html)). When you do this make sure that you pull the most recent version of the _master_ branch from the repository.
+4. If it shows the message _Able to merge._, you can click on _Create pull request_. If it shows the message _Can’t automatically merge._, it is wise to first merge the _master_ branch into your own branch. This can be done for example within your IDE (e.g. PyCharm) and resolve the conflicts there. How this can be done in PyCharm is explained [here](https://www.jetbrains.com/help/pycharm/apply-changes-from-one-branch-to-another.html). When you do this make sure that you pull the most recent version of the _master_ branch from the repository. After doing this, you can follow the previous steps again and if everything went right it should show the message _Able to merge._.
 
 ![image](https://user-images.githubusercontent.com/93335573/153596931-f684ab4f-a644-44f9-96d2-cdf3f1b7786d.png)
 
 ![image](https://user-images.githubusercontent.com/93335573/153596975-d705d4c7-438d-4a22-9ef7-ec4c89461de1.png)
 
 ![image](https://user-images.githubusercontent.com/93335573/153597316-e9316aec-52a8-4c91-9feb-0449b6c51ecc.png)
+
+5. Optionally you can add a description of your feature/functionality and click on _Create pull request_.
+
+![image](https://user-images.githubusercontent.com/93335573/153598841-f42c1585-097c-4bcd-9861-b42f5c70b4a6.png)
+
+6. When you are working with multiple people on a project, the others now have the possibility to review and comment on your work. When everyone agrees with your work, or when you are just working alone on this project, you can click on _Merge pull request_ and then your branch is merged with the master branch. You can then safely delete your branch (since all changes are now applied in the _master_ branch).
+
+![image](https://user-images.githubusercontent.com/93335573/153604397-e6aa9f81-e263-48db-9e07-b16a71e7ab59.png)
 
