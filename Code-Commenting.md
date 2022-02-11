@@ -1,0 +1,1 @@
+To make sure that others can understand your code, commenting is important. These can be single lines, by using `#`, or a block, using `'''`.
