@@ -3,6 +3,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
 
 ## Table of Contents
 * [[Add features/functionalities|Add features]]
+* Commenting the code
 * Description of some useful parts BlueSky
   * Traffic
   * Graphics
