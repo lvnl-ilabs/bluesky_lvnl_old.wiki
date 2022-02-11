@@ -1,4 +1,4 @@
-The file _traffic/lvnlvariables.py_ contains a class which contains LVNL specific variables. This class is initialized in the _traffic/traffic.py_ file as `lvnlvars`. Therefore in the code, these variables can be accessed by `bs.traf.lvnlvars.variable_name`.
+The file _traffic/lvnlvariables.py_ contains a class which contains LVNL specific variables. This class is initialized in the _traffic/traffic.py_ file as `lvnlvars`. Therefore in the code, these variables can be accessed with `bs.traf.lvnlvars.variable_name`.
 
 # Adding Variables
 If you would like to add an LVNL specific variable, you can just add it in the `initialize` method within the class (the length of the array/list is automatically changed when an aircraft is created/deleted):
