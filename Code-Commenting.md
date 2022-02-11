@@ -20,6 +20,7 @@ Date: ...
 A function/method description looks something like this:
 
 ```python
+'''
 Function: (Purpose of the function/method)
 Args:
     arg_1:    (Description of argument 1)
@@ -31,4 +32,5 @@ Returns:
 
 Created by: ...
 Date: ...
+'''
 ```
