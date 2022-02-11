@@ -3,11 +3,11 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
 
 ## Table of Contents
 * [[Add features/functionalities|Add features]]
-* Commenting the code
+* [[Code Commenting|Code Commenting]]
 * Description of some useful parts BlueSky
-  * Traffic
-  * Graphics
+  * [[Traffic|Traffic]]
+  * [[Graphics|Graphics]]
 * Description of iLabs specific features
   * [[LVNL Variables|LVNL Variables]]
   * [[Data Source & Data Feed|Data Source ; Data Feed]]
-  * TID
+  * [[TID|TID]]
