@@ -1,4 +1,16 @@
-To make sure that others can understand your code, commenting is important. These can be single lines, by using `#`, or a block, using `'''`. When you are creating functions (methods) and classes, it is very usefull to include a function (method)/class description. Next to commenting, it is also very useful to give your variables sensible names.
+To make sure that others can understand your code, commenting is important. These can be single lines, by using `#`, or a block, using `'''`. When creating a new python file, it is useful to add a file description (see below). When you are creating functions (methods) and classes, it is very usefull to include a function (method)/class description (see below). Next to commenting, it is also very useful to give your variables sensible names.
+
+# File Description
+A file description looks something like this:
+
+```python
+'''
+(Purpose of the python file)
+
+Created by: ...
+Date: ...
+'''
+```
 
 # Class Description
 A class description looks something like this:
