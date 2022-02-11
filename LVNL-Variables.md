@@ -37,6 +37,18 @@ def setvariable_name(self, idx: 'acid', ...)
     self.variable_name[idx] = ...
 ```
 
+When a variables needs to be updated over a specific interval, you can add this to the `udpate` method. In this example the method is called every 0.1 seconds, but this can be changed (`dt=...`).
+```python
+@timed_function(name='lvnlvars', dt=0.1)
+def update(self)
+
+    ...
+
+    self.variable_name = ...
+
+    ....
+```
+
 # Commands
 |Command|Arguments|Description|File
 |-------|---------|-----------|----
