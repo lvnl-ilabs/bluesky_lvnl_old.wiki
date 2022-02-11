@@ -38,3 +38,17 @@ def setvariable_name(self, idx: 'acid', ...)
 ```
 
 # Commands
+|Command|Arguments|Description|File
+|-------|---------|-----------|----
+|ARR|CALLSIGN ARRIVAL/STACK (ADDWPTS)|Set the arrival/stack|_traffic/lvnlvariables.py_
+|FLIGHTTYPE|CALLSIGN TYPE|Set the flight type|_traffic/lvnlvariables.py_
+|POSLABEL|CALLSIGN POSLABEL|Set the position of the track label|_traffic/lvnlvariables.py_
+|MICROLABEL|CALLSIGN|Show/Hide the micro label|_traffic/lvnlvariables.py_
+|REL|CALLSIGN|Release command|_traffic/lvnlvariables.py_
+|RWY|CALLSIGN RUNWAY|Set the runway|_traffic/lvnlvariables.py_
+|SID|CALLSIGN SID (ADDWPTS)|Set the SID|_traffic/lvnlvariables.py_
+|SSR|CALLSIGN SSR|Set the SSR code|_traffic/lvnlvariables.py_
+|SSRLABEL|CALLSIGN MODE|Show/Hide mode in SSR label|_traffic/lvnlvariables.py_
+|TRACKLABEL|CALLSIGN|Show/Hide the track label|_traffic/lvnlvariables.py_
+|UCO|CALLSIGN|Under control command|_traffic/lvnlvariables.py_
+|WTC|CALLSIGN WTC|Set the wake turbulence category|_traffic/lvnlvariables.py_
