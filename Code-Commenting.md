@@ -1,4 +1,4 @@
-To make sure that others can understand your code, commenting is important. These can be single lines, by using `#`, or a block, using `'''`. When you are creating functions (methods) and classes, it is very usefull to include a function (method)/class description.
+To make sure that others can understand your code, commenting is important. These can be single lines, by using `#`, or a block, using `'''`. When you are creating functions (methods) and classes, it is very usefull to include a function (method)/class description. Next to commenting, it is also very useful to give your variables sensible names.
 
 # Class Description
 A class description looks something like this:
@@ -23,8 +23,8 @@ A function/method description looks something like this:
 '''
 Function: (Purpose of the function/method)
 Args:
-    arg_1:    (Description of argument 1)
-    arg_2:    (Description of argument 1)
+    arg_1:    (Description of input 1)
+    arg_2:    (Description of input 1)
     ...
 Returns:
     return_1: (Description of returned item 1)
