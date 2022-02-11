@@ -6,5 +6,5 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
 * Description of some useful parts BlueSky
   * Graphics
 * Description of iLabs specific features
-  * LVNL Variables
+  * [[LVNL Variables|LVNL Variables]]
   * [[Data Source & Data Feed|Data Source ; Data Feed]]
