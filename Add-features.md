@@ -2,7 +2,7 @@ When you want to add a feature/functionality to the iLabs BlueSky version, you s
 
 # Create a new branch
 Follow the following steps to create a new branch:
-1. At the tab `Code` click on the branch button.
+1. Go to the tab `Code` and click on the branch button.
 
 ![image](https://user-images.githubusercontent.com/93335573/153594219-a03d0002-cd20-463d-ac01-dd1d3985a30f.png)
 
