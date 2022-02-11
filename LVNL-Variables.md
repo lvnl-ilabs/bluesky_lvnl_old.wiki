@@ -1,1 +1,1 @@
-text [here](/bluesky/settings.py)
+text [here](/settings.py/bluesky)
