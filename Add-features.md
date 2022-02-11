@@ -1,6 +1,6 @@
 When you want to add a feature/functionality to the iLabs BlueSky version, you should do this in a seperate branch. A new branch is basically a copy of the `master` branch. By creating a new branch, you prevent interfering with others that are working on BlueSky and you ensure that you always have a working program, namely the `master` version. After you fully tested your new feature, you can merge your branch into the `master` branch.
 
-# Create a new branch
+# Creating a new branch
 Follow the following steps to create a new branch:
 1. Go to the tab `Code` and click on the branch button.
 
