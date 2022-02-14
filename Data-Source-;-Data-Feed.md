@@ -3,7 +3,7 @@ The iLabs BlueSky version has the feature to display aircraft based on a data so
 # Structure
 The overall structure is shown below:
 
-![image](https://user-images.githubusercontent.com/93335573/153606392-97f08d66-fb68-42c4-bdfc-87369fdde9b6.png)
+![image](https://user-images.githubusercontent.com/93335573/153829228-03c00316-8e02-4f8b-a7b6-c4366887b294.png)
 
 There are three main components:
 1. _Tools_: Currently, there are two tools that process the data, based on the source (VEMMIS and live traffic). The python files contains one or more classes that process the data and format the data such that the plugin _DATASOURCE_ can merge and send the data into the simulation.
