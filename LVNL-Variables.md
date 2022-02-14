@@ -60,7 +60,7 @@ def update(self)
 |RWY|CALLSIGN RUNWAY|Set the runway|_traffic/lvnlvariables.py_
 |SID|CALLSIGN SID (ADDWPTS)|Set the SID|_traffic/lvnlvariables.py_
 |SSR|CALLSIGN SSR|Set the SSR code|_traffic/lvnlvariables.py_
-|SSRLABEL|CALLSIGN MODE|Show/Hide mode in SSR label|_traffic/lvnlvariables.py_
+|SSRLABEL|CALLSIGN|Show/Hide mode in SSR label|_traffic/lvnlvariables.py_
 |TRACKLABEL|CALLSIGN|Show/Hide the track label|_traffic/lvnlvariables.py_
 |UCO|CALLSIGN|Under control command|_traffic/lvnlvariables.py_
 |WTC|CALLSIGN WTC|Set the wake turbulence category|_traffic/lvnlvariables.py_
