@@ -12,6 +12,7 @@ Follow the following steps to create a new branch:
 ![image](https://user-images.githubusercontent.com/93335573/153594594-cbf79934-318c-4e2d-bbbe-35fa0c64a675.png)
 
 # Merging a branch
+Merging branches can be done using GitHub, which is explained below, but it can also be done in for example PyCharm (click [here](https://www.jetbrains.com/help/pycharm/apply-changes-from-one-branch-to-another.html) to see how to do this).
 1. Go to the tab `Pull requests` and click on _New pull request_.
 
 ![image](https://user-images.githubusercontent.com/93335573/153595626-29badb3b-eb5d-4300-b7e4-9b6697e9e277.png)
