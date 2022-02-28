@@ -11,6 +11,7 @@ In the BlueSky repository, the following folders can be found:
   * _ui_: From this folder everything related to the graphics is managed.
 
 * _data_: This folder contains the data needed for the simulation (e.g. navigation data, cache, performance).
+* _docs_: This folder contains some BlueSky documentation.
 * _extra_: -
 * _output_: In this folder the outputs of the simulation are stored (data logging).
 * _plugins_: This folder contains the BlueSky plugins.
