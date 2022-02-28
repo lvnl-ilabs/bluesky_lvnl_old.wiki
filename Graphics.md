@@ -50,7 +50,7 @@ def draw(self):
     # When an object is instanced, the graphics card uses the same vertices multiple times:
     self.instanced_object.draw(n_instances=...)
 ```
-* **Update**: Here the buffers are updated with new data. This would look something like this:
+* **Update**: Here the buffers are updated with new data. How to get the data from the simulation part is explained in the _Update_ section below. In the code, updating buffers would look something like this:
 ```python
 def some_update_function(self):
     ...
@@ -63,3 +63,5 @@ The `glhelpers.py` file contains classes to process the buffers and VAOs. These 
 ```python
 from bluesky.ui.qtgl import glhelpers as glh
 ```
+
+# Update
