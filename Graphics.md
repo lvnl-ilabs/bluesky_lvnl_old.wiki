@@ -71,5 +71,5 @@ bs.net.actnodedata_changed.connect(self.actdata_changed)
 ```
 The standard input arguments are:
 * `nodeid`: The id of the node sending the data.
-* `nodedata`: The new data
+* `nodedata`: The data
 * `changed_elems`: A list containing the elements that have new data, for example `ACDATA` or `ATCMODE`.
