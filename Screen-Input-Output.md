@@ -5,7 +5,7 @@ def function_name(self, data):
     ...
     bs.net.send_event(b'EVENT_NAME', data)
 ```
-* **Stream**: Send data with a time interval, e.g. traffic data.
+* **Stream**: Send data with a time interval, e.g. traffic data. There are x types of stream data: `SIMINFO`, `TRAILS`, `ACDATA` and `ROUTEDATA`. The stream data is send using a function in _screenio.py_:
 ```python
 def function_name(self, data):
     ...
