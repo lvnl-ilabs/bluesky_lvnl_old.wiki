@@ -1,2 +1,11 @@
 In the BlueSky repository, the following folders can be found:
-- bluesky: 
+* _bluesky_: This folder contains the python files of the simulator
+  * _core_: This folder contains the core of the simulator. For example, managing the simulation time, the traffic arrays (change length when aircraft are created/deleted), loading plugins, ... etc.
+  * _navdatabase_: In this folder the navigation databases are loaded and managed (waypoints, airports, ... etc.).
+  * _network_: This folder contains python files that manage the nodes/servers and sending data to the different parts.
+  * _simulation_: In this folder the data is send from the simulation to the graphics part (_screenio.py_) and the the simulation is performed, i.e. start, stop, performing a step (_simulation.py_).
+  * _stack_: These python files process the commands.
+  * _test_: -
+  * _tools_: This folder contains tools used within BlueSky, e.g. ISA calculations.
+  * _traffic_: In this folder all calculation for the air traffic is performed.
+  * _ui_: From this folder everything related to the graphics is managed.
