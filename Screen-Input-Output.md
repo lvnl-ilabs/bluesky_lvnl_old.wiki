@@ -11,3 +11,5 @@ def function_name(self, arguments):
     ...
     bs.net.send_stream(b'STREAM_NAME', data)
 ```
+
+In _ui/guiclient.py_ the data is received and processed for the graphics part.
