@@ -65,3 +65,11 @@ from bluesky.ui.qtgl import glhelpers as glh
 ```
 
 # Update
+To get the data from the simulation part, you can connect a function to the "network" when the class is initialized. This function is often called `self.actdata_changed()`. In this way this function is called every time when there is new data.
+```python
+bs.net.actnodedata_changed.connect(self.actdata_changed)
+```
+The standard input arguments are:
+* `nodeid`: The id of the node sending the data.
+* `nodedata`: The new data
+* `changed_elems`: A list containing the elements that have new data, for example `ACDATA` or `ATCMODE`.
