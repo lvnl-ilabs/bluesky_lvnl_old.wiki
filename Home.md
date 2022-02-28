@@ -5,7 +5,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
 * [[Add features/functionalities|Add features]]
 * [[Code Commenting|Code Commenting]]
 * [[Description of BlueSky]]
-  * [[Sreen IO|Screen Input Output]]
+  * [[Screen IO|Screen Input Output]]
   * [[Traffic|Traffic]]
   * [[Graphics|Graphics]]
 * Description of iLabs specific features
