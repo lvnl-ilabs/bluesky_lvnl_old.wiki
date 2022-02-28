@@ -9,3 +9,11 @@ In the BlueSky repository, the following folders can be found:
   * _tools_: This folder contains tools used within BlueSky, e.g. ISA calculations.
   * _traffic_: In this folder all calculation for the air traffic is performed.
   * _ui_: From this folder everything related to the graphics is managed.
+
+* _data_: This folder contains the data needed for the simulation (e.g. navigation data, cache, performance).
+* _extra_: -
+* _output_: In this folder the outputs of the simulation are stored (data logging).
+* _plugins_: This folder contains the BlueSky plugins.
+* _scenario_: This folder contains the scenario files.
+* _utils_: This folder contains some miscellaneous python files (e.g. creating scenarios).
+* (_venv_): When a virtual environment is created, this is stored in this folder.
