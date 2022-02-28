@@ -1,5 +1,7 @@
 When using QtGL, which is the default, the python files in _ui/qtgl_ are used. Every python file processes a different part of the graphics interface. For example, _gltraffic.py_ is used to draw the traffic related graphics on the screen and _glnavdata.py_ is used to draw all navigation related graphics (like waypoints, airports, ... etc.). The python files that are used to draw things on the radar screen (the ones that start with _gl_) all have the same structure, which is explained below. These python files use functionalities from _glhelpers.py_.
 
+To draw things, the graphics card uses vertices. These are basically just points (vertex) with (screen) coordinates. You can tell the graphics card what is should do with these vertices, which is called the primitive type (e.g. lines, triangles, ... etc.).
+
 To eventually draw things on the screen, OpenGL is used. If you want to learn more about this, you can checkout [this](https://learnopengl.com/) website.
 
 # Radar screen graphics
@@ -25,7 +27,39 @@ def __init__(self, parent=None):
 ```
 * **Create**: Here the buffers and VAOs are created. This looks something like this:
 ```python
-
+def create(self):
+    ...
+    # Create buffers
+    self.buffer_name.create(buffer_size, drawing_type)
+    ...
+    # Create VAOs
+    self.object_name.create(vertex=..., color=..., other_attributes)
+    # Optionally you can also set some attributes using:
+    self.object_name.set_attribs(attribute_1=..., attribute_2=..., other_attributes)
+    ...
+    # Initialize text objects
+    self.text_name.create(text_buffer, other_attributes)
+    ...
+```
+* **Draw**: Here the objects are actually drawn. This looks something like this:
+```python
+def draw(self):
+    ...
+    self.object_name.draw()
+    ...
+    # When an object is instanced, the graphics card uses the same vertices multiple times:
+    self.instanced_object.draw(n_instances=...)
+```
+* **Update**: Here the buffers are updated with new data. This would look something like this:
+```python
+def some_update_function(self):
+    ...
+    self.buffer_name.update(data)
+    ...
 ```
 
 # glhelpers
+The `glhelpers.py` file contains classes to process the buffers and VAOs. These classes are imported in the other files:
+```python
+from bluesky.ui.qtgl import glhelpers as glh
+```
