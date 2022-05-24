@@ -1,7 +1,7 @@
 |What|Who
 |----|---
 |Maps|Jan Post
-|TID|Jan Post, Bob van Dillen
+|TID|Jan Post, Bob van Dillen, Mitchell de Keijzer
 |High Resolution Meteo|Stijn Brunia
 |VEMMIS data|Bob van Dillen
 |LVNL Variables|Bob van Dillen, Mitchell de Keijzer
