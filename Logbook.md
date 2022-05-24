@@ -1,4 +1,4 @@
-|What|Who
+|Feature/Functionality|Who
 |----|---
 |Maps|Jan Post
 |TID|Jan Post, Bob van Dillen, Mitchell de Keijzer
