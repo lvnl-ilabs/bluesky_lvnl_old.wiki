@@ -8,7 +8,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
   * [[Screen IO|Screen Input Output]]
   * [[Traffic|Traffic]]
   * [[Graphics|Graphics]]
-* Description of iLabs specific features
+* [[Description of iLabs specific features|iLabs features]]
   * [[LVNL Variables|LVNL Variables]]
   * [[Data Source & Data Feed|Data Source ; Data Feed]]
   * [[TID|TID]]
