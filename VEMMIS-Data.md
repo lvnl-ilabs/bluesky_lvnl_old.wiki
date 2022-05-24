@@ -12,6 +12,15 @@ The VEMMIS data contains of 6 csv files:
 These files should be stored in a folder inside the folder _scenario/LVNL/Data_. By using the REPLAY or PLAYBACK command, the scenario can be started. More information about this can be found [[here|Data Source ; Data Feed]].
 
 # Reading and processing
-
+Reading and processing the VEMMIS data is done in the first class (`VEMMISRead`) in the pyhton file _tools/vemmisread.py_, by using a number of methods (functions in a class). For this Pandas DataFrames are used. There are several methods that are usefull when you want to change some things in the scenario:
+* `select_flights()`: Within this method it is possible to select the desired flight, for example when you want only inbound or outbound flights. This would look something like this:
+```python
+self.flightdata = self.flightdata.loc[self.flightdata['FLIGHT_TYPE'] == 'INBOUND']
+```
+* `get_initial()`: Within this method, the desired initial commands can be selected. This is done by calling the method that creates the initial commands and their corresponding time. This would look something like this (for an arbitrary "simulationname"):
+```python
+cmds, cmdst = self.initial_simulationname()
+```
+* `initial_simulationname()`:  This is a method you can create yourself. The "standard" method is `self.initial(swdatafeed)`.
 
 # Initializing
