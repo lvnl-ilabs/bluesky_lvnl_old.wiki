@@ -1,0 +1,1 @@
+When you add features/functionalities to the iLabs version of BlueSky, please add a page to the wiki where you describe the feature/functionality and explain how this can be used (i.e. a user guide).
