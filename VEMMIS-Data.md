@@ -21,6 +21,16 @@ self.flightdata = self.flightdata.loc[self.flightdata['FLIGHT_TYPE'] == 'INBOUND
 ```python
 cmds, cmdst = self.initial_simulationname()
 ```
-* `initial_simulationname()`:  This is a method you can create yourself. The "standard" method is `self.initial(swdatafeed)`.
+* `initial_simulationname()`:  This is a method you can create yourself. The "standard" method is `self.initial(swdatafeed)`. Within these methods you can create commands for all flights or for a group of flights based on a parameter. This would look something like this:
+```python
+# For all flights
+cmds += list('DELRTE '+self.flightdata['CALLSIGN'])  # A list with the commands for all flights
+cmdst += list(self.flightdata['SIM_START'] + 0.01)  # A list with the execute time (0.01 is added for safety, such that the command is executed after the flight is created)
+
+# For a group of flights
+outbound = self.flightdata.loc[self.flightdata['FLIGHT_TYPE'] == 'OUTBOUND']  # Select outbound flights
+cmds += list("SID "+outbound['CALLSIGN']+", "+outbound['SID']+", OFF")
+cmdst += list(outbound['SIM_START'] + 0.01)
+```
 
 # Initializing
