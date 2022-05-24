@@ -8,6 +8,7 @@
 |Live data|Bob van Dillen
 |Data feed|Bob van Dillen
 |History symbols|Bob van Dillen
+|ATC Mode|Bob van Dillen, Mitchell de Keijzer
 |Aircraft labels (layout and repositioning)|Bob van Dillen
 |Dashed/dotted lines and dots|Bob van Dillen
 |Distributed simulation|Mitchell de Keijzer
