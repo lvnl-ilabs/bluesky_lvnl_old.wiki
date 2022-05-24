@@ -7,4 +7,5 @@
 |Live data|Bob van Dillen
 |Data feed|Bob van Dillen
 |Aircraft labels (layout and repositioning)|Bob van Dillen
+|Dashed and dotted lines|Bob van Dillen
 |Distributed simulation|Mitchell de Keijzer
