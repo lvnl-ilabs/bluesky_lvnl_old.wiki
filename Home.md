@@ -13,4 +13,6 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
   * [[Data Source & Data Feed|Data Source ; Data Feed]]
   * [[TID|TID]]
   * [[VEMMIS Data|VEMMIS Data]]
+  * [[High Resolution Meteo|High Resolution Meteo]]
+  * [[Distributed Simulation|Distributed Simulation]]
 * [[Logbook|Logbook]]
