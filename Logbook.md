@@ -12,7 +12,6 @@
 |ATC Mode|Bob van Dillen, Mitchell de Keijzer
 |Aircraft labels (layout and repositioning)|Bob van Dillen
 |Dashed/dotted lines and dots|Bob van Dillen
-|T-bar|Bob van Dillen, Mitchell de Keijzer
 |Distributed simulation|Mitchell de Keijzer
 
 # Simulations
