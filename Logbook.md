@@ -1,3 +1,4 @@
+# Features/Functionalities
 |Feature/Functionality|Who
 |----|---
 |Maps|Jan Post, Mitchell de Keijzer
@@ -13,3 +14,9 @@
 |Dashed/dotted lines and dots|Bob van Dillen
 |T-bar|Bob van Dillen, Mitchell de Keijzer
 |Distributed simulation|Mitchell de Keijzer
+
+# Simulations
+|Simulation|Who
+|----|---
+|T-Bar|Bob van Dillen, Mitchell de Keijzer
+|VNR|Mitchell de Keijzer
