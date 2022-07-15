@@ -1,0 +1,1 @@
+Within the GitHub a To Do list and a list with Bugs is provided. These are called issues and can be found in the 
