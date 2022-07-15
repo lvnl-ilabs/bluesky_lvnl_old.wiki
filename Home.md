@@ -2,8 +2,9 @@
 This repository contains the iLabs version of [BlueSky](https://github.com/TUDelft-CNS-ATM/bluesky). This wiki contains a guide for adding features/functionalities and the description of the iLabs specific features of BlueSky. If you want to learn more about the "basic" BlueSky version, click [here](https://github.com/TUDelft-CNS-ATM/bluesky/wiki).
 
 ## Table of Contents
-* [[Add features/functionalities|Add features]]
-* [[Code Commenting|Code Commenting]]
+* Programming iLabs - BlueSky
+  * [[Add features/functionalities|Add features]]
+  * [[Code Commenting|Code Commenting]]
 * [[Description of BlueSky]]
   * [[Screen IO|Screen Input Output]]
   * [[Traffic|Traffic]]
