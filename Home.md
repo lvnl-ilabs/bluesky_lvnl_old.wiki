@@ -3,6 +3,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
 
 ## Table of Contents
 * Programming iLabs - BlueSky
+  * [[To Do and Bugs|To Do and Bugs]]
   * [[Add features/functionalities|Add features]]
   * [[Code Commenting|Code Commenting]]
 * [[Description of BlueSky]]
