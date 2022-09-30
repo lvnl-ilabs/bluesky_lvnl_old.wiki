@@ -57,5 +57,11 @@ def commandname(idx, ...)
 The command data should then be processed in the *ui/qtgl/trafficui.py* file. This should be done in the `set_trafficdata` function. To process the data of the new command, a new `if` statement should be added where it is checked if the incomming data is from the new command. Next the GUI traffic data can be set.
 
 ```python
-def set_trafficdata(self, data)
+def set_trafficdata(self, data):
+    
+    ...
+    
+    if data.guitrafdata['cmd'] == 'COMMANDNAME':
+        idx = data.guitrafdata['data'][0]
+        self.variable_name[idx] = ...
 ```
