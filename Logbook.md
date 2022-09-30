@@ -13,6 +13,7 @@
 |Aircraft labels (layout and repositioning)|Bob van Dillen
 |Dashed/dotted lines and dots|Bob van Dillen
 |Distributed simulation|Mitchell de Keijzer
+|GUI traffic variables|Bob van Dillen
 
 # Simulations
 |Simulation|Who
