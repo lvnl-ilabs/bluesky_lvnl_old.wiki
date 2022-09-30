@@ -12,6 +12,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
   * [[Graphics|Graphics]]
 * [[Description of iLabs specific features|iLabs features]]
   * [[LVNL Variables|LVNL Variables]]
+  * [[GUI Traffic Variables]]
   * [[Data Source & Data Feed|Data Source ; Data Feed]]
   * [[TID|TID]]
   * [[VEMMIS Data|VEMMIS Data]]
