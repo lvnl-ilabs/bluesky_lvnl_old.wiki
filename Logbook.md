@@ -6,7 +6,7 @@
 |Dual TID|Ajay Kumbhar
 |High Resolution Meteo|Stijn Brunia
 |VEMMIS data|Bob van Dillen, Mitchell de Keijzer
-|LVNL Variables|Bob van Dillen, Mitchell de Keijzer
+|LVNL Variables|Bob van Dillen, Mitchell de Keijzer, Ajay Kumbhar
 |Live data|Bob van Dillen
 |Data feed|Bob van Dillen
 |History symbols|Bob van Dillen
