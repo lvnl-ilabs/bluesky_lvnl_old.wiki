@@ -64,3 +64,4 @@ def update(self)
 |TRACKLABEL|CALLSIGN|Show/Hide the track label|_traffic/lvnlvariables.py_
 |UCO|CALLSIGN|Under control command|_traffic/lvnlvariables.py_
 |WTC|CALLSIGN WTC|Set the wake turbulence category|_traffic/lvnlvariables.py_
+|SYMBOL|CALLSIGN SYMBOL|Set the responsible flight officer|_traffic/lvnlvariables.py_
