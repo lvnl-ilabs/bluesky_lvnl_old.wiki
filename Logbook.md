@@ -16,6 +16,7 @@
 |Dashed/dotted lines and dots|Bob van Dillen
 |Distributed simulation|Mitchell de Keijzer
 |GUI traffic variables|Bob van Dillen
+|Deselecting flight|Bob van Dillen
 |Track Symbols|Ajay Kumbhar
 |Add route data|Ajay Kumbhar
 
