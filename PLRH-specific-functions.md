@@ -32,3 +32,6 @@ on both function tids, added the show route functionality in a tid button
 
 ## Autostart TIDS and IA
 Automatically start the tids and interaction area by putting  autostartTIDS = True autostartIA = True in the settings file
+
+
+
