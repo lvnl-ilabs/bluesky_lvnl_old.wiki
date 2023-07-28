@@ -54,6 +54,7 @@ def update(self)
 |-------|---------|-----------|----
 |ARR|CALLSIGN ARRIVAL/STACK (ADDWPTS)|Set the arrival/stack|_traffic/lvnlvariables.py_
 |FLIGHTTYPE|CALLSIGN TYPE|Set the flight type|_traffic/lvnlvariables.py_
+|FIRSTWP|CALLSIGN WAYPOINT|SET FIRST WAYPOINT IN FMS|_traffic/lvnlvariables.py_
 |POSLABEL|CALLSIGN POSLABEL|Set the position of the track label|_traffic/lvnlvariables.py_
 |MICROLABEL|CALLSIGN|Show/Hide the micro label|_traffic/lvnlvariables.py_
 |REL|CALLSIGN|Release command|_traffic/lvnlvariables.py_
