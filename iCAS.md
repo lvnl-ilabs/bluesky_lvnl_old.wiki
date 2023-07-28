@@ -1,1 +1,1 @@
-blabla
+The iCas mode currently is mainly different in the TID's. Switching can be done using atcmode app_icas or acc_icas. APP, ACC, APP_AAA, ACC_AAA all lead to the AAA mode. The iCAS modes are programmed exactly the same as the two different AAA modes
