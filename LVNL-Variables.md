@@ -65,7 +65,7 @@ def update(self)
 |SSRLABEL|CALLSIGN|Show/Hide mode in SSR label|_traffic/lvnlvariables.py_
 |TRACKLABEL|CALLSIGN|Show/Hide the track label|_traffic/lvnlvariables.py_
 |SETCLR|GROUP COLOR/(R,G,B)|Set the color of a group|_traffic/lvnlvariables.py_
-|SETTRAILCOLOR|CALLSIGN COLOR/(R,G,B)|Set the color of a group|_traffic/lvnlvariables.py_
+|SETTRAILCOLOR|CALLSIGN COLOR/(R,G,B)|Set the color of an aircraft (by making its own distinct group)|_traffic/lvnlvariables.py_
 |UCO|CALLSIGN|Under control command|_traffic/lvnlvariables.py_
 |WTC|CALLSIGN WTC|Set the wake turbulence category|_traffic/lvnlvariables.py_
 |SYMBOL|CALLSIGN SYMBOL|Set the responsible flight officer|_traffic/lvnlvariables.py_
