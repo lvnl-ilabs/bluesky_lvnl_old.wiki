@@ -22,6 +22,9 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
   * [[Instructor TID|Instructor TID]]
   * [[iCAS|iCAS]]
   * [[Interaction area|Interaction area]]
+  * [[PLRH specific functions|PLRH specific functions]]
+  * [[Recruitment specific functions|Recruitment specific functions]]
+
 
 
 * [[Logbook|Logbook]]
