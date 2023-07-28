@@ -20,6 +20,8 @@
 |Distributed simulation|Mitchell de Keijzer
 |GUI traffic variables|Bob van Dillen
 |Selecting/Deselecting flight|Bob van Dillen
+|DTG nextwp|Jorn van Beek
+|cachedumper|Jorn van Beek
 
 # Simulations
 |Simulation|Who
@@ -28,4 +30,3 @@
 |GMP-VNR|Mitchell de Keijzer
 |GMP-EOR|Ajay Kumbhar
 |PLRH|Lars Dijkstra, Winand Mathoera, Bob van Dillen
-|DTG nextwp|Jorn van Beek
