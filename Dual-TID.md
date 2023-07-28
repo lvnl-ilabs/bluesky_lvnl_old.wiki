@@ -3,7 +3,7 @@ In iLabs, the commands can be passed through the Touch Input Device (TID) that h
 ![main](https://user-images.githubusercontent.com/108079996/197798901-1517ce6a-c1d3-4ea0-95d7-9423a443994b.png)
 
 EDIT:
-The tids can be activated through a setting called 'autostartTIDS' in the settings file, set this to true and they will appear automatically. 
+The tids can be activated through a setting called 'autostartTIDS =True' in the settings file, set this to true and they will appear automatically by calling the 'autostarttids()' function. Note that this is a bit glitchy when it comes to setting the correct window size.
 
 The TIDs can be activated through the button click event that has been enabled in _mainwindow.py_ file that can be accessed through the _bluesky/ui/qtgl_ directory. The toolboxes in the main program are shown in the above figure and by clicking this toolbox, corresponding windows will be popped on with the initial menu. The button click event will activate the `start_tid()` function which is present in _tid.py_ having the same directory as mentioned above. 
 
