@@ -21,6 +21,7 @@ This repository contains the iLabs version of [BlueSky](https://github.com/TUDel
   * [[Distributed Simulation|Distributed Simulation]]
   * [[Instructor TID|Instructor TID]]
   * [[iCAS|iCAS]]
+  * [[interactionarea|interactionarea]]
 
 
 * [[Logbook|Logbook]]
