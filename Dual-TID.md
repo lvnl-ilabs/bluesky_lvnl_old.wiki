@@ -24,6 +24,8 @@ The inputs should be processed from the TID. These inputs are processed in _guic
 | CHAR | Add a character  |
 | COR  | Correct command  |
 | CLR  | Clear command  |
+| SETACT  | set acid in command line  |
+| EXQNOAC  | execute command without aircraft selected |
 
 Some buttons is enabled to present another menu or also called as submenu. This can be done with `change_tid()` function which is present in the same _tid.py_ file. This function also requires 2 arguments as window name and the layout name. It is important to note that the window name should be same while presenting submenus else the program will stop and show an error. Following shows an example for the change of windows for TID Function with `layout2` layout.
 ```python
