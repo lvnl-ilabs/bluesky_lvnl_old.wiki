@@ -58,10 +58,13 @@ def update(self)
 |MICROLABEL|CALLSIGN|Show/Hide the micro label|_traffic/lvnlvariables.py_
 |REL|CALLSIGN|Release command|_traffic/lvnlvariables.py_
 |RWY|CALLSIGN RUNWAY|Set the runway|_traffic/lvnlvariables.py_
+|INTERCEPT|CALLSIGN (RUNWAY,DEST,HDG)|Intercept runway with current Autopilot Heading|_traffic/lvnlvariables.py_
 |SID|CALLSIGN SID (ADDWPTS)|Set the SID|_traffic/lvnlvariables.py_
 |SSR|CALLSIGN SSR|Set the SSR code|_traffic/lvnlvariables.py_
 |SSRLABEL|CALLSIGN|Show/Hide mode in SSR label|_traffic/lvnlvariables.py_
 |TRACKLABEL|CALLSIGN|Show/Hide the track label|_traffic/lvnlvariables.py_
+|SETCLR|GROUP COLOR/(R,G,B)|Set the color of a group|_traffic/lvnlvariables.py_
+|SETTRAILCOLOR|CALLSIGN COLOR/(R,G,B)|Set the color of a group|_traffic/lvnlvariables.py_
 |UCO|CALLSIGN|Under control command|_traffic/lvnlvariables.py_
 |WTC|CALLSIGN WTC|Set the wake turbulence category|_traffic/lvnlvariables.py_
 |SYMBOL|CALLSIGN SYMBOL|Set the responsible flight officer|_traffic/lvnlvariables.py_
